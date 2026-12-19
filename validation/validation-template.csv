@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 valid records,ACCEPTED: 24 valid records,PASS,screenshots/06-validation-tests.png
+T02,Missing or empty input,Reject missing file,REJECTED: File not found,PASS,screenshots/06-validation-tests.png
+T03,Constraint violation,Reject negative value,REJECTED: Negative value,PASS,screenshots/06-validation-tests.png
